@@ -1034,3 +1034,8 @@ a.built-by-pill:hover .bb-arrow { transform: translateX(3px); }
 .prices { list-style: none; margin: 0 auto; padding: 0; max-width: 720px; }
 .prices li { display: flex; justify-content: space-between; gap: 1rem; padding: .85rem 0; border-bottom: 1px solid rgba(3,32,62,.14); font-size: 1.05rem; }
 .prices strong { color: var(--orange-ink); white-space: nowrap; }
+
+.work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+.work-card { margin: 0; }
+.work-card img { width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 6px; }
+.work-card figcaption { margin-top: .6rem; font-weight: 600; color: var(--navy); }
