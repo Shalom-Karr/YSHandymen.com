@@ -1030,3 +1030,7 @@ a.built-by-pill:hover .bb-arrow { transform: translateX(3px); }
   body { color: #000; }
   .reveal { opacity: 1 !important; transform: none !important; }
 }
+
+.prices { list-style: none; margin: 0 auto; padding: 0; max-width: 720px; }
+.prices li { display: flex; justify-content: space-between; gap: 1rem; padding: .85rem 0; border-bottom: 1px solid rgba(3,32,62,.14); font-size: 1.05rem; }
+.prices strong { color: var(--orange-ink); white-space: nowrap; }
