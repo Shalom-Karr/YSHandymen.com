@@ -23,12 +23,17 @@
           '</div>';
         return;
       }
-      grid.innerHTML = rows.map(function (g) {
+      var faucet = '<article class="ba-card"><div class="ba-pair">' +
+        '<figure><span class="ba-tag">Before</span><img src="assets/kitchen-faucet-before.jpg" alt="Before: Kitchen Faucet" loading="lazy"></figure>' +
+        '<figure><span class="ba-tag ba-tag--after">After</span><img src="assets/kitchen-faucet-after.jpg" alt="After: Kitchen Faucet" loading="lazy"></figure>' +
+        '</div><div class="ba-body"><h3>Kitchen Faucet</h3></div></article>';
+      grid.innerHTML = faucet + rows.map(function (g) {
+        var noLabels = /^swingset$/i.test(g.title || '');
         return '<article class="ba-card">' +
           '<div class="ba-pair">' +
-          '<figure><span class="ba-tag">Before</span>' +
+          '<figure>' + (noLabels ? '' : '<span class="ba-tag">Before</span>') +
           '<img src="' + sbu.img(g.before_path) + '" alt="Before: ' + sbu.esc(g.title) + '" loading="lazy"></figure>' +
-          '<figure><span class="ba-tag ba-tag--after">After</span>' +
+          '<figure>' + (noLabels ? '' : '<span class="ba-tag ba-tag--after">After</span>') +
           '<img src="' + sbu.img(g.after_path) + '" alt="After: ' + sbu.esc(g.title) + '" loading="lazy"></figure>' +
           '</div>' +
           '<div class="ba-body"><h3>' + sbu.esc(g.title) + '</h3>' +
